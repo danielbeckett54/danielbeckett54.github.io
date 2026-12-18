@@ -373,7 +373,7 @@ a {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
   gap: 1.25rem;
 }
 
@@ -446,6 +446,15 @@ a {
   margin: 0 0 0.5rem;
   font-size: 1.15rem;
   letter-spacing: -0.015em;
+}
+
+.card-title-link {
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.card-title-link:hover {
+  color: var(--accent);
 }
 
 .card-desc {
